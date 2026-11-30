@@ -1,6 +1,6 @@
 # AWS IP for Surge Generated from https://ip-ranges.amazonaws.com/ip-ranges.json
-# CreateDate: 2026-11-29-13-17-05
-# Total lines: 17838
+# CreateDate: 2026-11-30-17-27-05
+# Total lines: 17839
 # https://github.com/rnlo/r
 IP-CIDR,3.4.12.4/32,no-resolve
 IP-CIDR,3.5.140.0/22,no-resolve
@@ -10354,6 +10354,7 @@ IP-CIDR,100.62.64.0/22,no-resolve
 IP-CIDR,100.62.68.0/22,no-resolve
 IP-CIDR,184.198.80.0/25,no-resolve
 IP-CIDR,32.202.228.0/22,no-resolve
+IP-CIDR,13.185.168.0/23,no-resolve
 IP-CIDR,77.112.112.0/22,no-resolve
 IP-CIDR,77.112.12.0/22,no-resolve
 IP-CIDR,77.112.4.0/22,no-resolve
