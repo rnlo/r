@@ -1,6 +1,6 @@
 # AWS IP for Surge Generated from https://ip-ranges.amazonaws.com/ip-ranges.json
-# CreateDate: 2026-12-02-03-17-05
-# Total lines: 17847
+# CreateDate: 2026-12-03-00-37-05
+# Total lines: 17873
 # https://github.com/rnlo/r
 IP-CIDR,3.4.12.4/32,no-resolve
 IP-CIDR,3.5.140.0/22,no-resolve
@@ -3775,7 +3775,6 @@ IP-CIDR,54.240.244.0/22,no-resolve
 IP-CIDR,69.107.7.96/29,no-resolve
 IP-CIDR,76.223.170.0/28,no-resolve
 IP-CIDR,150.222.102.0/24,no-resolve
-IP-CIDR,1.178.86.0/24,no-resolve
 IP-CIDR,1.178.172.0/23,no-resolve
 IP-CIDR,3.2.106.0/24,no-resolve
 IP-CIDR,3.4.12.2/32,no-resolve
@@ -8183,7 +8182,6 @@ IP-CIDR,13.128.0.0/16,no-resolve
 IP-CIDR,35.55.22.0/24,no-resolve
 IP-CIDR,51.74.128.0/18,no-resolve
 IP-CIDR,54.194.0.0/15,no-resolve
-IP-CIDR,1.178.86.0/24,no-resolve
 IP-CIDR,3.2.106.0/24,no-resolve
 IP-CIDR,15.129.80.0/22,no-resolve
 IP-CIDR,35.50.232.0/24,no-resolve
@@ -9257,45 +9255,71 @@ IP-CIDR,15.200.28.88/29,no-resolve
 IP-CIDR,52.61.40.104/29,no-resolve
 IP-CIDR,13.244.202.40/29,no-resolve
 IP-CIDR,13.245.166.176/29,no-resolve
+IP-CIDR,3.43.131.0/25,no-resolve
 IP-CIDR,16.162.162.96/29,no-resolve
+IP-CIDR,3.45.4.0/25,no-resolve
 IP-CIDR,13.112.191.184/29,no-resolve
+IP-CIDR,3.44.158.128/25,no-resolve
 IP-CIDR,35.75.131.80/29,no-resolve
 IP-CIDR,13.124.145.16/29,no-resolve
 IP-CIDR,3.38.90.8/29,no-resolve
+IP-CIDR,3.43.10.128/25,no-resolve
 IP-CIDR,15.152.24.128/29,no-resolve
+IP-CIDR,18.96.19.0/25,no-resolve
 IP-CIDR,13.127.70.136/29,no-resolve
+IP-CIDR,18.96.235.128/25,no-resolve
 IP-CIDR,3.109.72.152/29,no-resolve
 IP-CIDR,18.60.78.240/28,no-resolve
+IP-CIDR,18.99.164.0/25,no-resolve
 IP-CIDR,13.213.75.224/29,no-resolve
+IP-CIDR,18.99.32.128/25,no-resolve
 IP-CIDR,52.221.221.128/29,no-resolve
 IP-CIDR,13.55.255.216/29,no-resolve
+IP-CIDR,18.98.207.0/25,no-resolve
 IP-CIDR,3.26.127.24/29,no-resolve
 IP-CIDR,108.137.114.0/28,no-resolve
+IP-CIDR,18.98.101.128/25,no-resolve
 IP-CIDR,16.50.248.32/28,no-resolve
+IP-CIDR,18.99.194.128/25,no-resolve
+IP-CIDR,18.97.65.128/25,no-resolve
 IP-CIDR,56.68.33.32/28,no-resolve
 IP-CIDR,3.103.24.192/28,no-resolve
+IP-CIDR,5.60.33.128/25,no-resolve
+IP-CIDR,18.97.82.128/25,no-resolve
 IP-CIDR,43.209.155.112/28,no-resolve
+IP-CIDR,18.99.9.128/25,no-resolve
 IP-CIDR,3.98.171.224/29,no-resolve
 IP-CIDR,35.182.14.48/29,no-resolve
+IP-CIDR,3.40.10.128/25,no-resolve
 IP-CIDR,3.68.251.232/29,no-resolve
 IP-CIDR,35.157.127.248/29,no-resolve
 IP-CIDR,16.62.188.224/28,no-resolve
+IP-CIDR,18.98.226.128/25,no-resolve
 IP-CIDR,13.48.4.192/29,no-resolve
 IP-CIDR,13.51.253.80/29,no-resolve
+IP-CIDR,18.99.103.128/25,no-resolve
 IP-CIDR,15.160.55.112/29,no-resolve
 IP-CIDR,15.161.192.240/28,no-resolve
+IP-CIDR,18.99.212.0/25,no-resolve
 IP-CIDR,18.100.209.192/28,no-resolve
+IP-CIDR,18.96.197.0/25,no-resolve
 IP-CIDR,3.251.148.120/29,no-resolve
+IP-CIDR,3.40.146.128/25,no-resolve
 IP-CIDR,34.250.63.248/29,no-resolve
 IP-CIDR,18.169.230.200/29,no-resolve
+IP-CIDR,3.41.22.0/25,no-resolve
 IP-CIDR,35.176.92.32/29,no-resolve
 IP-CIDR,13.36.84.112/29,no-resolve
+IP-CIDR,18.98.68.128/25,no-resolve
 IP-CIDR,52.47.73.72/29,no-resolve
+IP-CIDR,18.96.161.128/25,no-resolve
 IP-CIDR,51.16.103.16/28,no-resolve
 IP-CIDR,3.28.255.80/28,no-resolve
 IP-CIDR,15.184.184.96/29,no-resolve
 IP-CIDR,15.228.126.200/29,no-resolve
 IP-CIDR,18.231.194.8/29,no-resolve
+IP-CIDR,3.44.196.128/25,no-resolve
+IP-CIDR,3.41.224.0/25,no-resolve
 IP-CIDR,34.228.4.208/28,no-resolve
 IP-CIDR,44.192.245.160/28,no-resolve
 IP-CIDR,44.192.255.128/28,no-resolve
@@ -9304,6 +9328,8 @@ IP-CIDR,3.43.80.0/25,no-resolve
 IP-CIDR,52.15.247.208/29,no-resolve
 IP-CIDR,13.56.32.200/29,no-resolve
 IP-CIDR,3.101.177.48/29,no-resolve
+IP-CIDR,3.42.16.128/25,no-resolve
+IP-CIDR,18.98.52.0/25,no-resolve
 IP-CIDR,35.82.136.192/29,no-resolve
 IP-CIDR,35.83.248.40/29,no-resolve
 IP-CIDR,44.242.161.24/29,no-resolve
