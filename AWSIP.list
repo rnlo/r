@@ -1,6 +1,6 @@
 # AWS IP for Surge Generated from https://ip-ranges.amazonaws.com/ip-ranges.json
-# CreateDate: 2026-12-10-23-07-05
-# Total lines: 17939
+# CreateDate: 2026-12-11-22-37-05
+# Total lines: 17941
 # https://github.com/rnlo/r
 IP-CIDR,3.4.12.4/32,no-resolve
 IP-CIDR,3.5.140.0/22,no-resolve
@@ -3796,7 +3796,6 @@ IP-CIDR,54.240.244.0/22,no-resolve
 IP-CIDR,69.107.7.96/29,no-resolve
 IP-CIDR,76.223.170.0/28,no-resolve
 IP-CIDR,150.222.102.0/24,no-resolve
-IP-CIDR,1.178.86.0/24,no-resolve
 IP-CIDR,1.178.172.0/23,no-resolve
 IP-CIDR,3.2.106.0/24,no-resolve
 IP-CIDR,3.4.12.2/32,no-resolve
@@ -5734,6 +5733,7 @@ IP-CIDR,43.218.158.0/23,no-resolve
 IP-CIDR,43.218.160.0/22,no-resolve
 IP-CIDR,16.27.196.0/23,no-resolve
 IP-CIDR,16.27.198.0/23,no-resolve
+IP-CIDR,16.27.202.0/23,no-resolve
 IP-CIDR,16.50.144.0/25,no-resolve
 IP-CIDR,16.50.144.128/25,no-resolve
 IP-CIDR,16.50.161.0/25,no-resolve
@@ -7141,6 +7141,7 @@ IP-CIDR,155.146.192.0/20,no-resolve
 IP-CIDR,198.41.96.0/24,no-resolve
 IP-CIDR,24.110.8.0/23,no-resolve
 IP-CIDR,56.10.0.0/16,no-resolve
+IP-CIDR,56.244.0.0/16,no-resolve
 IP-CIDR,204.236.128.0/18,no-resolve
 IP-CIDR,1.178.7.0/24,no-resolve
 IP-CIDR,3.5.88.0/22,no-resolve
@@ -8221,7 +8222,6 @@ IP-CIDR,13.128.0.0/16,no-resolve
 IP-CIDR,35.55.22.0/24,no-resolve
 IP-CIDR,51.74.128.0/18,no-resolve
 IP-CIDR,54.194.0.0/15,no-resolve
-IP-CIDR,1.178.86.0/24,no-resolve
 IP-CIDR,3.2.106.0/24,no-resolve
 IP-CIDR,15.129.80.0/22,no-resolve
 IP-CIDR,35.50.232.0/24,no-resolve
@@ -11553,6 +11553,7 @@ IP-CIDR,2600:f0fb:f022::/48,no-resolve
 IP-CIDR,2600:f0fb:f10e::/48,no-resolve
 IP-CIDR,2606:7b40:10ff::/59,no-resolve
 IP-CIDR,2606:7b40:1a1f:c340::/60,no-resolve
+IP-CIDR,2606:7b40:1a46:4340::/60,no-resolve
 IP-CIDR,2620:107:4000:8700::/56,no-resolve
 IP-CIDR,2a05:d06a:800::/40,no-resolve
 IP-CIDR,2600:1f32:ec00::/40,no-resolve
@@ -15595,6 +15596,7 @@ IP-CIDR,2600:f0fb:f022::/48,no-resolve
 IP-CIDR,2600:f0fb:f10e::/48,no-resolve
 IP-CIDR,2606:7b40:10ff::/59,no-resolve
 IP-CIDR,2606:7b40:1a1f:c340::/60,no-resolve
+IP-CIDR,2606:7b40:1a46:4340::/60,no-resolve
 IP-CIDR,2a05:d06a:800::/40,no-resolve
 IP-CIDR,2600:1f32:ec00::/40,no-resolve
 IP-CIDR,2600:1fba:e000::/40,no-resolve
