@@ -1,6 +1,6 @@
 # AWS IP for Surge Generated from https://ip-ranges.amazonaws.com/ip-ranges.json
-# CreateDate: 2026-12-17-10-07-05
-# Total lines: 17977
+# CreateDate: 2026-12-18-05-17-05
+# Total lines: 17981
 # https://github.com/rnlo/r
 IP-CIDR,3.4.12.4/32,no-resolve
 IP-CIDR,3.5.140.0/22,no-resolve
@@ -3763,6 +3763,7 @@ IP-CIDR,52.93.178.129/32,no-resolve
 IP-CIDR,52.93.178.145/32,no-resolve
 IP-CIDR,52.93.193.192/32,no-resolve
 IP-CIDR,52.219.220.0/23,no-resolve
+IP-CIDR,64.27.3.0/24,no-resolve
 IP-CIDR,69.107.3.176/29,no-resolve
 IP-CIDR,72.44.32.0/19,no-resolve
 IP-CIDR,104.255.59.239/32,no-resolve
@@ -4123,6 +4124,7 @@ IP-CIDR,52.219.44.0/22,no-resolve
 IP-CIDR,54.222.92.0/22,no-resolve
 IP-CIDR,54.239.192.0/19,no-resolve
 IP-CIDR,56.240.0.0/16,no-resolve
+IP-CIDR,64.27.10.0/24,no-resolve
 IP-CIDR,98.130.0.0/16,no-resolve
 IP-CIDR,99.82.162.0/24,no-resolve
 IP-CIDR,104.255.57.167/32,no-resolve
@@ -4648,7 +4650,6 @@ IP-CIDR,52.144.216.8/31,no-resolve
 IP-CIDR,54.240.200.0/24,no-resolve
 IP-CIDR,54.253.0.0/16,no-resolve
 IP-CIDR,96.0.120.0/21,no-resolve
-IP-CIDR,103.14.4.0/23,no-resolve
 IP-CIDR,150.222.15.127/32,no-resolve
 IP-CIDR,150.222.48.64/27,no-resolve
 IP-CIDR,150.222.234.66/31,no-resolve
@@ -5773,6 +5774,7 @@ IP-CIDR,43.216.72.0/24,no-resolve
 IP-CIDR,43.217.174.0/23,no-resolve
 IP-CIDR,56.68.36.0/23,no-resolve
 IP-CIDR,56.69.112.0/23,no-resolve
+IP-CIDR,56.70.108.0/23,no-resolve
 IP-CIDR,3.102.47.0/24,no-resolve
 IP-CIDR,3.102.48.0/24,no-resolve
 IP-CIDR,3.102.49.0/24,no-resolve
@@ -6065,6 +6067,7 @@ IP-CIDR,32.201.196.0/23,no-resolve
 IP-CIDR,32.201.88.0/23,no-resolve
 IP-CIDR,32.202.236.0/23,no-resolve
 IP-CIDR,32.203.32.0/23,no-resolve
+IP-CIDR,32.203.36.0/23,no-resolve
 IP-CIDR,44.199.180.0/23,no-resolve
 IP-CIDR,44.199.222.128/26,no-resolve
 IP-CIDR,44.202.79.128/25,no-resolve
@@ -8234,6 +8237,7 @@ IP-CIDR,18.140.0.0/15,no-resolve
 IP-CIDR,51.92.0.0/16,no-resolve
 IP-CIDR,52.60.0.0/16,no-resolve
 IP-CIDR,52.78.0.0/16,no-resolve
+IP-CIDR,64.27.3.0/24,no-resolve
 IP-CIDR,72.44.32.0/19,no-resolve
 IP-CIDR,216.244.48.0/20,no-resolve
 IP-CIDR,1.178.26.0/24,no-resolve
@@ -8355,6 +8359,7 @@ IP-CIDR,16.15.176.0/20,no-resolve
 IP-CIDR,35.50.209.0/24,no-resolve
 IP-CIDR,52.62.0.0/15,no-resolve
 IP-CIDR,52.94.249.224/28,no-resolve
+IP-CIDR,64.27.10.0/24,no-resolve
 IP-CIDR,98.130.0.0/16,no-resolve
 IP-CIDR,184.32.0.0/14,no-resolve
 IP-CIDR,16.50.0.0/15,no-resolve
@@ -8522,7 +8527,6 @@ IP-CIDR,52.94.248.16/28,no-resolve
 IP-CIDR,52.94.249.96/28,no-resolve
 IP-CIDR,54.253.0.0/16,no-resolve
 IP-CIDR,96.0.120.0/21,no-resolve
-IP-CIDR,103.14.4.0/23,no-resolve
 IP-CIDR,198.41.100.0/24,no-resolve
 IP-CIDR,216.244.4.0/24,no-resolve
 IP-CIDR,3.5.126.0/23,no-resolve
