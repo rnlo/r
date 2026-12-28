@@ -1,6 +1,6 @@
 # China IP for Surge Generated from https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt
-# Updated at 12/27/2026 10:02:40 AM (EST)
-# Total lines: 3860
+# Updated at 12/28/2026 01:31:44 PM (EST)
+# Total lines: 3857
 # https://github.com/rnlo/r
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
@@ -3359,10 +3359,7 @@ IP-CIDR,211.90.128.0/18
 IP-CIDR,211.90.192.0/20
 IP-CIDR,211.90.216.0/21
 IP-CIDR,211.90.224.0/19
-IP-CIDR,211.91.0.0/18
-IP-CIDR,211.91.64.0/19
-IP-CIDR,211.91.96.0/20
-IP-CIDR,211.91.120.0/21
+IP-CIDR,211.91.0.0/17
 IP-CIDR,211.91.128.0/18
 IP-CIDR,211.91.216.0/21
 IP-CIDR,211.91.224.0/19

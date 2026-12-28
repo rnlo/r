@@ -1,6 +1,6 @@
 # AWS IP for Surge Generated from https://ip-ranges.amazonaws.com/ip-ranges.json
-# CreateDate: 2026-12-27-11-27-05
-# Total lines: 17999
+# CreateDate: 2026-12-28-16-47-05
+# Total lines: 18003
 # https://github.com/rnlo/r
 IP-CIDR,3.4.12.4/32,no-resolve
 IP-CIDR,3.5.140.0/22,no-resolve
@@ -3105,6 +3105,7 @@ IP-CIDR,15.230.39.20/31,no-resolve
 IP-CIDR,15.230.251.7/32,no-resolve
 IP-CIDR,15.251.0.25/32,no-resolve
 IP-CIDR,16.198.0.0/16,no-resolve
+IP-CIDR,16.214.64.0/22,no-resolve
 IP-CIDR,46.51.208.0/22,no-resolve
 IP-CIDR,52.86.0.0/15,no-resolve
 IP-CIDR,52.93.90.196/32,no-resolve
@@ -3671,6 +3672,7 @@ IP-CIDR,15.230.222.0/24,no-resolve
 IP-CIDR,16.15.56.0/23,no-resolve
 IP-CIDR,16.24.0.0/16,no-resolve
 IP-CIDR,16.58.0.0/16,no-resolve
+IP-CIDR,16.214.60.0/22,no-resolve
 IP-CIDR,23.254.28.0/23,no-resolve
 IP-CIDR,52.93.127.95/32,no-resolve
 IP-CIDR,52.93.127.148/32,no-resolve
@@ -3810,7 +3812,6 @@ IP-CIDR,54.240.244.0/22,no-resolve
 IP-CIDR,69.107.7.96/29,no-resolve
 IP-CIDR,76.223.170.0/28,no-resolve
 IP-CIDR,150.222.102.0/24,no-resolve
-IP-CIDR,1.178.86.0/24,no-resolve
 IP-CIDR,1.178.172.0/23,no-resolve
 IP-CIDR,3.2.106.0/24,no-resolve
 IP-CIDR,3.4.12.2/32,no-resolve
@@ -8011,6 +8012,7 @@ IP-CIDR,99.77.55.253/32,no-resolve
 IP-CIDR,1.178.91.0/24,no-resolve
 IP-CIDR,15.177.64.0/23,no-resolve
 IP-CIDR,15.193.9.0/24,no-resolve
+IP-CIDR,16.214.64.0/22,no-resolve
 IP-CIDR,46.51.208.0/22,no-resolve
 IP-CIDR,52.86.0.0/15,no-resolve
 IP-CIDR,54.25.20.0/24,no-resolve
@@ -8216,6 +8218,7 @@ IP-CIDR,15.193.172.0/22,no-resolve
 IP-CIDR,16.15.56.0/23,no-resolve
 IP-CIDR,16.24.0.0/16,no-resolve
 IP-CIDR,16.58.0.0/16,no-resolve
+IP-CIDR,16.214.60.0/22,no-resolve
 IP-CIDR,23.254.28.0/23,no-resolve
 IP-CIDR,52.94.248.112/28,no-resolve
 IP-CIDR,155.146.144.0/20,no-resolve
@@ -8265,7 +8268,6 @@ IP-CIDR,13.128.0.0/16,no-resolve
 IP-CIDR,35.55.22.0/24,no-resolve
 IP-CIDR,51.74.128.0/18,no-resolve
 IP-CIDR,54.194.0.0/15,no-resolve
-IP-CIDR,1.178.86.0/24,no-resolve
 IP-CIDR,3.2.106.0/24,no-resolve
 IP-CIDR,15.129.80.0/22,no-resolve
 IP-CIDR,35.50.232.0/24,no-resolve
@@ -10485,6 +10487,8 @@ IP-CIDR,32.202.232.0/23,no-resolve
 IP-CIDR,32.202.234.0/23,no-resolve
 IP-CIDR,32.203.38.0/23,no-resolve
 IP-CIDR,32.203.40.0/23,no-resolve
+IP-CIDR,32.203.44.0/23,no-resolve
+IP-CIDR,32.203.46.0/23,no-resolve
 IP-CIDR,13.185.168.0/23,no-resolve
 IP-CIDR,77.112.112.0/22,no-resolve
 IP-CIDR,77.112.12.0/22,no-resolve
