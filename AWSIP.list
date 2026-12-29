@@ -1,6 +1,6 @@
 # AWS IP for Surge Generated from https://ip-ranges.amazonaws.com/ip-ranges.json
-# CreateDate: 2026-12-28-16-47-05
-# Total lines: 18003
+# CreateDate: 2026-12-29-13-57-05
+# Total lines: 18007
 # https://github.com/rnlo/r
 IP-CIDR,3.4.12.4/32,no-resolve
 IP-CIDR,3.5.140.0/22,no-resolve
@@ -11411,6 +11411,7 @@ IP-CIDR,2620:107:4000:7000::/56,no-resolve
 IP-CIDR,2620:107:4000:901b::/64,no-resolve
 IP-CIDR,2a05:d030:c000::/40,no-resolve
 IP-CIDR,2a05:d079:c000::/40,no-resolve
+IP-CIDR,2001:3fc7:f600::/40,no-resolve
 IP-CIDR,2406:daeb:4000::/40,no-resolve
 IP-CIDR,2600:1f11:c000::/36,no-resolve
 IP-CIDR,2600:1f38:800::/40,no-resolve
@@ -11542,6 +11543,7 @@ IP-CIDR,2600:f0f3:f010:3700::/56,no-resolve
 IP-CIDR,2606:7b40:1a4c:c000::/60,no-resolve
 IP-CIDR,2620:107:4000:4701::/64,no-resolve
 IP-CIDR,2a05:d074:b000::/40,no-resolve
+IP-CIDR,2001:3fc7:f200::/40,no-resolve
 IP-CIDR,2400:6500:0:9::3/128,no-resolve
 IP-CIDR,2404:c2c0:f300::/40,no-resolve
 IP-CIDR,2406:daa0:4800::/40,no-resolve
@@ -15496,6 +15498,7 @@ IP-CIDR,2606:f40:fffe::/48,no-resolve
 IP-CIDR,2606:7b40:1000:72d0::/60,no-resolve
 IP-CIDR,2606:7b40:1a47:4000::/60,no-resolve
 IP-CIDR,2a05:d030:c000::/40,no-resolve
+IP-CIDR,2001:3fc7:f600::/40,no-resolve
 IP-CIDR,2406:daeb:4000::/40,no-resolve
 IP-CIDR,2600:1f11:c000::/36,no-resolve
 IP-CIDR,2600:1f38:800::/40,no-resolve
@@ -15606,6 +15609,7 @@ IP-CIDR,2600:f0f0:5534::/48,no-resolve
 IP-CIDR,2600:f0f3:f010:3700::/56,no-resolve
 IP-CIDR,2606:7b40:1a4c:c000::/60,no-resolve
 IP-CIDR,2a05:d074:b000::/40,no-resolve
+IP-CIDR,2001:3fc7:f200::/40,no-resolve
 IP-CIDR,2404:c2c0:f300::/40,no-resolve
 IP-CIDR,2406:daba:2000::/40,no-resolve
 IP-CIDR,2600:f0f0:85::/48,no-resolve
